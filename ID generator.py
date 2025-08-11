@@ -1,0 +1,27 @@
+#ID generator by Enoch Ateesa Kalule on 10/01/2024 with proper python spacing
+#main requirements of the assignment are the following below
+print('Please enter the following information:\n')
+#\n prints blank line
+first_name = input('First Name:')
+last_name = input('Last Name:')
+email = input('Email Address:')
+phone_number = input('Phone Number:')
+job_title = input('Job Title:')
+id_number = input('ID Number:')
+#additional requiremants in assignment are below
+hair_color = input('Hair Color:')
+eye_color = input('Eye color:')
+month_started_work = input('Month Of Starting Work:')
+advanced_training = input('Have you completed advanced training:')
+print('\n The ID Card is:')
+print('-------------------------------------')
+print(f'{first_name.upper()},{last_name.capitalize()}')
+print(job_title.title())
+print(f'ID : {id_number}')
+print()
+print(email.lower())
+print(phone_number)
+print()
+print(f'Hair: {hair_color.capitalize():15} Eyes: {eye_color.capitalize()}')
+print(f'Month: {month_started_work.capitalize():14} Training: {advanced_training.capitalize()}')
+print('-------------------------------------------------')
